@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fernweh Roasters — Small-batch coffee, roasted in-house</title>
+<style>
+  :root{
+    --cream:#F6F1E7;
+    --espresso:#2B1D14;
+    --rust:#B5582C;
+    --olive:#6B7654;
+    --line:rgba(43,29,20,0.15);
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background:var(--cream);
+    color:var(--espresso);
+    line-height:1.6;
+  }
+  h1,h2,h3{
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    font-weight:700;
+    letter-spacing:0.02em;
+  }
+  .wrap{max-width:900px; margin:0 auto; padding:0 24px;}
+
+  /* Hero */
+  header.hero{
+    background:var(--espresso);
+    color:var(--cream);
+    text-align:center;
+    padding:90px 24px 70px;
+  }
+  header.hero .eyebrow{
+    text-transform:uppercase;
+    letter-spacing:0.25em;
+    font-size:0.75rem;
+    color:var(--rust);
+    margin-bottom:14px;
+  }
+  header.hero h1{
+    font-size:clamp(2.4rem, 6vw, 4rem);
+    line-height:1.1;
+    margin-bottom:18px;
+  }
+  header.hero p{
+    font-size:1.1rem;
+    max-width:520px;
+    margin:0 auto 28px;
+    opacity:0.85;
+  }
+  .btn{
+    display:inline-block;
+    background:var(--rust);
+    color:var(--cream);
+    text-decoration:none;
+    padding:14px 32px;
+    border-radius:2px;
+    font-family:'Helvetica Neue', Arial, sans-serif;
+    font-weight:700;
+    letter-spacing:0.05em;
+    text-transform:uppercase;
+    font-size:0.85rem;
+  }
+
+  /* Sections */
+  section{padding:64px 24px;}
+  section h2{
+    font-size:1.8rem;
+    margin-bottom:32px;
+    border-bottom:2px solid var(--rust);
+    display:inline-block;
+    padding-bottom:8px;
+  }
+  .section-head{text-align:center;}
+  .section-head h2{display:inline-block;}
+
+  /* Menu */
+  .menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));
+    gap:28px;
+    margin-top:8px;
+  }
+  .menu-item h3{font-size:1.1rem; margin-bottom:6px;}
+  .menu-item .price{color:var(--rust); font-weight:700; font-family:'Helvetica Neue',Arial,sans-serif;}
+  .menu-item p{font-size:0.95rem; opacity:0.85; margin-top:4px;}
+
+  /* About */
+  .about{
+    background:var(--olive);
+    color:var(--cream);
+  }
+  .about .wrap{max-width:700px; text-align:center;}
+  .about p{font-size:1.05rem;}
+
+  /* Find us / hours */
+  .info-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+  }
+  .info-grid h3{
+    font-size:1.1rem;
+    margin-bottom:12px;
+    color:var(--rust);
+    font-family:'Helvetica Neue', Arial, sans-serif;
+  }
+  table.hours{width:100%; font-size:0.95rem;}
+  table.hours td{padding:4px 0; border-bottom:1px solid var(--line);}
+  table.hours td:last-child{text-align:right; font-weight:700;}
+  .map-placeholder{
+    width:100%;
+    height:180px;
+    background:repeating-linear-gradient(45deg, var(--line), var(--line) 10px, transparent 10px, transparent 20px);
+    border:1px solid var(--line);
+    border-radius:4px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:0.85rem;
+    color:var(--espresso);
+    opacity:0.6;
+    margin-top:10px;
+  }
+
+  @media (max-width:640px){
+    .info-grid{grid-template-columns:1fr;}
+    header.hero{padding:64px 20px 50px;}
+    section{padding:48px 20px;}
+  }
+
+  footer{
+    text-align:center;
+    padding:28px 20px;
+    font-size:0.85rem;
+    background:var(--espresso);
+    color:var(--cream);
+    opacity:0.7;
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="eyebrow">Small-Batch Coffee Roastery</div>
+  <h1>Fernweh Roasters</h1>
+  <p>We roast in small batches, every week, and serve it fresh from our corner shop in town.</p>
+  <a class="btn" href="#find-us">Visit Us</a>
+</header>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="section-head"><h2>On the Menu</h2></div>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <h3>House Espresso <span class="price">$3.50</span></h3>
+        <p>Our signature blend — chocolate, hazelnut, soft acidity.</p>
+      </div>
+      <div class="menu-item">
+        <h3>Pour Over <span class="price">$4.50</span></h3>
+        <p>Rotating single-origin, brewed to order.</p>
+      </div>
+      <div class="menu-item">
+        <h3>Flat White <span class="price">$4.00</span></h3>
+        <p>Double espresso, steamed milk, velvet finish.</p>
+      </div>
+      <div class="menu-item">
+        <h3>Cold Brew <span class="price">$4.00</span></h3>
+        <p>Steeped 18 hours, served over ice.</p>
+      </div>
+      <div class="menu-item">
+        <h3>Cardamom Bun <span class="price">$3.00</span></h3>
+        <p>Baked fresh each morning by our friends next door.</p>
+      </div>
+      <div class="menu-item">
+        <h3>Bag of Beans <span class="price">$16.00</span></h3>
+        <p>250g, whole or ground, roasted this week.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap">
+    <h2>Our Story</h2>
+    <p>Fernweh started as a single roaster in a garage and a love of long mornings. These days we roast just enough to keep things fresh, source directly from farms we've visited, and pour every cup like it's the only one we'll make today.</p>
+  </div>
+</section>
+
+<section id="find-us">
+  <div class="wrap">
+    <div class="section-head"><h2>Find Us & Hours</h2></div>
+    <div class="info-grid">
+      <div>
+        <h3>Location</h3>
+        <p>14 Mill Lane<br>Riverside District<br>Your City, 00000</p>
+        <div class="map-placeholder">Map embed goes here</div>
+      </div>
+      <div>
+        <h3>Opening Hours</h3>
+        <table class="hours">
+          <tr><td>Monday – Friday</td><td>7:00 – 17:00</td></tr>
+          <tr><td>Saturday</td><td>8:00 – 16:00</td></tr>
+          <tr><td>Sunday</td><td>8:00 – 14:00</td></tr>
+          <tr><td>Public Holidays</td><td>Closed</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Fernweh Roasters. All rights reserved.
+</footer>
+
+<!-- CHATBOT EMBED: paste your chatbot embed snippet below this line -->
+
+</body>
+</html>
